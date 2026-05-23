@@ -1,0 +1,7 @@
+   hypertable_name    | total_size 
+----------------------+------------
+ energy_readings      | 907 MB
+ energy_readings_3h   | 915 MB
+ energy_readings_week | 907 MB
+(3 rows)
+

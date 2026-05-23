@@ -1,0 +1,7 @@
+       view_name        |  count  
+------------------------+---------
+ energy_readings_15min  | 2689000
+ energy_readings_hourly |  673000
+ energy_readings_daily  |   29000
+(3 rows)
+

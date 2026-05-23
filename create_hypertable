@@ -1,0 +1,12 @@
+-- Step 3.1: Convert energy_readings to hypertable (1-day chunks per spec)
+SELECT create_hypertable(
+    'energy_readings',
+    'timestamp',
+    chunk_time_interval => INTERVAL '1 day',
+    if_not_exists => TRUE
+);
+
+-- Verify hypertable
+SELECT hypertable_name, num_dimensions
+FROM timescaledb_information.hypertables
+WHERE hypertable_name = 'energy_readings';

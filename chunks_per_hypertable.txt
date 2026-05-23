@@ -1,0 +1,7 @@
+   hypertable_name    | chunk_count 
+----------------------+-------------
+ energy_readings      |          29
+ energy_readings_3h   |         225
+ energy_readings_week |           5
+(3 rows)
+

@@ -1,0 +1,25 @@
+=== Infrastructure report Gnd 23 Gic 2026 17:11:38 CAT ===
+Linux edwinkennedy-VirtualBox 5.15.0-67-generic #74~20.04.1-Ubuntu SMP Wed Feb 22 14:52:34 UTC 2023 x86_64 x86_64 x86_64 GNU/Linux
+psql (PostgreSQL) 12.22 (Ubuntu 12.22-0ubuntu0.20.04.4)
+localhost:5432 - accepting connections
+   extname   | extversion 
+-------------+------------
+ timescaledb | 2.11.2
+(1 row)
+
+   hypertable_name    
+----------------------
+ energy_readings
+ energy_readings_3h
+ energy_readings_week
+(3 rows)
+
+  count  
+---------
+ 8065000
+(1 row)
+
+active
+active
+active
+Python 3.8.10

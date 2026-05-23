@@ -1,0 +1,2 @@
+psql:step6_aggregations.sql:10: NOTICE:  refreshing continuous aggregate "energy_readings_15min"
+HINT:  Use WITH NO DATA if you do not want to refresh the continuous aggregate on creation.

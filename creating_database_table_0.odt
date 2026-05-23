@@ -1,0 +1,14 @@
+sudo -u postgres psql -d smartgrid <<'EOF'
+CREATE EXTENSION IF NOT EXISTS timescaledb;
+CREATE TABLE IF NOT EXISTS energy_readings (
+    meter_id    VARCHAR(10) NOT NULL,
+    timestamp   TIMESTAMPTZ NOT NULL,
+    power       DOUBLE PRECISION NOT NULL,
+    voltage     DOUBLE PRECISION NOT NULL,
+    current     DOUBLE PRECISION NOT NULL,
+    frequency   DOUBLE PRECISION NOT NULL,
+    energy      DOUBLE PRECISION NOT NULL
+);
+CREATE INDEX IF NOT EXISTS idx_energy_readings_meter_ts
+    ON energy_readings (meter_id, timestamp DESC);
+EOF
